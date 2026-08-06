@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Request a Quote — S.R Group of Warehousing</title>
+  <meta name="description" content="Request a quote for storage, fumigation or distribution from S.R Group of Warehousing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader"><div class="loader-dot"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand"><img src="logo.png" alt="logo"><div><div class="title">S.R Group of Warehousing</div><div class="tag">Your Storage, Our Priority</div></div></div>
+      <nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="quote.html" aria-current="page">Request a Quote</a><a href="contact.html">Contact</a></nav>
+      <div class="header-actions"><a href="contact.html" class="btn-3d">Contact</a><button class="hamburger" aria-label="Menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button></div>
+    </div>
+  </header>
+
+  <section class="hero" style="background-image:url('https://source.unsplash.com/1600x900/?logistics,warehouse')">
+    <div class="hero-inner">
+      <div class="hero-card"><h1>Request a Quote</h1><p>Tell us about your storage needs — we’ll provide a tailored plan and pricing.</p><a class="btn btn-ghost" href="#quote-form">Fill Quote Form</a></div>
+      <aside style="display:flex;flex-direction:column;gap:12px"><div class="stat"><div class="num">Fast</div><div class="label">Response</div></div><div class="stat"><div class="num">Tailored</div><div class="label">Plans</div></div></aside>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="page-card" id="quote-form">
+        <h1>Request a Quote</h1>
+
+        <form data-form="formspree" action="https://formspree.io/f/mpwkpddd" method="POST" style="display:grid;gap:12px">
+          <input type="text" name="hp-field" style="display:none" tabindex="-1" autocomplete="off">
+          <input class="input" name="company" placeholder="Company Name" required>
+          <input class="input" name="contact_person" placeholder="Contact Person" required>
+          <input class="input" type="email" name="email" placeholder="Email Address" required>
+          <input class="input" name="phone" placeholder="Phone Number" required>
+          <input class="input" name="service_required" placeholder="Service Required (Storage, Fulfilment, etc.)">
+          <textarea name="details" placeholder="Project details (pallets, duration, special handling)"></textarea>
+          <button class="btn-3d" type="submit">Submit Request</button>
+          <div class="form-status" role="status" aria-live="polite" style="display:none"></div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner"><div><strong style="color:var(--primary-dark)">S.R Group of Warehousing</strong><div class="muted">Your Storage, Our Priority</div></div><div class="footer-links"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="contact.html">Contact</a></div><div class="footer-contact">9867241448\8369143403 | uttamdhumal73@gmail.com</div></div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
